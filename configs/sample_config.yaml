@@ -1,0 +1,40 @@
+run:
+  seed: 7
+  start_date: "2020-01-01"
+  end_date: "2023-12-31"
+  initial_capital: 100000
+  run_id_prefix: "vhedge_public_demo"
+
+assets:
+  RISK_A:
+    annual_return: 0.095
+    annual_volatility: 0.180
+    sleeve: "risk"
+  RISK_B:
+    annual_return: 0.080
+    annual_volatility: 0.150
+    sleeve: "risk"
+  DEF_A:
+    annual_return: 0.035
+    annual_volatility: 0.065
+    sleeve: "defensive"
+  DEF_B:
+    annual_return: 0.030
+    annual_volatility: 0.050
+    sleeve: "defensive"
+  CASH:
+    annual_return: 0.015
+    annual_volatility: 0.003
+    sleeve: "cash"
+
+allocation:
+  base_risk_weight: 0.60
+  defensive_weight: 0.30
+  cash_weight: 0.10
+  lookback_days: 63
+  volatility_target: 0.10
+  drawdown_soft_limit: -0.10
+  drawdown_hard_limit: -0.18
+  min_risk_scale: 0.35
+  max_turnover_per_rebalance: 0.20
+  rebalance_frequency: "W-FRI"

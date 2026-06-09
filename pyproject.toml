@@ -1,0 +1,19 @@
+[project]
+name = "vhedge-risk-allocation-demo"
+version = "0.1.0"
+description = "Synthetic defensive multi-asset risk allocation demo"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyyaml>=6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
